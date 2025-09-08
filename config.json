@@ -1,0 +1,19 @@
+{
+    "client_id": "",
+    "client_secret": "",
+    "redirect_uri": "https://127.0.0.1",
+    "config": [
+        {
+            "name": "Bibi Blocksberg",
+            "playlist_id": "XXXXXXXXXXXXXXXX",
+            "artist_id": "3t2iKODSDyzoDJw7AsD99u",
+            "include_regex": "^Folge(.)*$"
+        },
+        {
+            "name": "Bibi & Tina",
+            "playlist_id": "YYYYYYYYYYYYYYYYY",
+            "artist_id": "2x8vG4f0HYXzMEo3xNsoiI",
+            "include_regex": "^Folge(.)*$"
+        }
+   ]
+}
