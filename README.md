@@ -72,6 +72,7 @@ The script uses a `config.json` file for configuration:
 | `redirect_uri`  | Your Spotify redirect URI                        | Yes      |
 | `name`          | The config name                                  | No       |
 | `artist_id`     | The Spotify ID of the artist                     | Yes      |
+| `show_id`       | The Spotify ID of the show                       | Yes      |
 | `playlist_id`   | The Spotify ID for the new playlist to be filled | Yes      |
 
 
