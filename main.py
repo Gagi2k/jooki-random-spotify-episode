@@ -23,6 +23,7 @@ for idx, config in enumerate(settings["config"]):
             results = sp.next(results)
             albums.extend(results['items'])
 
+        albums = [x for x in albums if x is not None]
         filtered_albums = list(filter(lambda album : re.match(config["include_regex"],album['name']), albums))
 
         print("Available Albums:")
@@ -50,6 +51,7 @@ for idx, config in enumerate(settings["config"]):
             results = sp.next(results)
             episodes.extend(results['items'])
 
+        episodes = [x for x in episodes if x is not None]
         filtered_episodes = list(filter(lambda episode : re.match(config["include_regex"],episode['name']), episodes))
 
         print("Available Episodes:")
