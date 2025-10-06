@@ -52,7 +52,7 @@ for idx, config in enumerate(settings["config"]):
             episodes.extend(results['items'])
 
         episodes = [x for x in episodes if x is not None]
-        filtered_episodes = list(filter(lambda episode : re.match(config["include_regex"],episode['name']), episodes))
+        filtered_episodes = list(filter(lambda episode : re.match(config["include_regex"],episode['name']) and episode['is_playable'], episodes))
 
         print("Available Episodes:")
         for episode in filtered_episodes:
